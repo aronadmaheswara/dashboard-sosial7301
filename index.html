@@ -103,7 +103,7 @@ select.pill,.sel select,.f select,.row3 select{appearance:none;-webkit-appearanc
 <nav id="mb" aria-label="Aplikasi"></nav>
 <dialog id="dlg"></dialog><dialog id="cal"></dialog><div id="toast"></div>
 <script>
-const API=''; /* tempel URL Web App Apps Script di sini (lihat README) */
+const API='https://script.google.com/macros/s/AKfycbxLoJtAiYh_GpmrSkKYbliDz-dHJTRnEjyU_CG58ctgcqMblKT6CoJQMSPZ30x9lWvx/exec'; /* tempel URL Web App Apps Script di sini (lihat README) */
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ls={g(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const IC={pal:'<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/>',pen:'<path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',grip:'<path d="M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01"/>',grid:'<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',
